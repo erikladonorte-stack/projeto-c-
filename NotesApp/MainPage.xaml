@@ -26,6 +26,21 @@
                 Clicked="LimparButton_Clicked"
                 HorizontalOptions="Fill" />
 
+            <Button
+             x:Name="LerButton"
+             Text="Ler ultimo Arquivo" 
+             SemanticProperties.Hint="Lê o ultimo arquivo"
+             Clicked="LerButton_Clicked"
+             HorizontalOptions="Fill" />
+            <Button
+            x:Name="DeletarButton"
+            Text="Deletar arquivo" 
+            SemanticProperties.Hint="Deleta o arquivo"
+            Clicked="DeletarButton_Clicked"
+            HorizontalOptions="Fill" />
+
+
+
             <Editor x:Name="ArquivoEditor"
             Placeholder="Enter your response here"
             HeightRequest="450"/>
